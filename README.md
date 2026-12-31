@@ -1,1 +1,1 @@
-# controller-sdk-rs
+# 🦀 controller-sdk-rs
