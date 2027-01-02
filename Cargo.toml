@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+# SDK crates are added here once the spec is approved by the maintainer. No implementation yet.
+members = []
+
+# Shared strict lints for all workspace crates.
+# A crate opts in with the line `[lints] workspace = true` in its own Cargo.toml.
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+missing_debug_implementations = "warn"
+unreachable_pub = "warn"
+rust_2018_idioms = { level = "warn", priority = -1 }
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+# Warnings fail the build in CI and in `make check` (the `-D warnings` flag).
+# Each exception is written as `#[allow(lint, reason = "…")]` with a reason.

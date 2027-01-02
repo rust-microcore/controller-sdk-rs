@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Fast checks before a commit: fmt + clippy, without tests.
+# The full run (with tests) — on pre-push and in CI.
+# Do not bypass the hook with --no-verify.
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+exec scripts/checks.sh --fast
