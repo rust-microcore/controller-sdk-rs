@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Final run before push — exactly the same checks as in CI (with tests).
+# Red tests will not slip through this way: commit them locally, push after the implementation.
+# Do not bypass the hook with --no-verify.
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+exec scripts/checks.sh
