@@ -4,9 +4,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-> **In development — nothing to use yet.** This is a port of the Microcore
-> Controller SDK from Go to Rust. For now the repository holds the project rules, the
-> checks and a draft spec. There is no crate code: it appears once the spec is
+> **In development — nothing to use yet.** This is a Rust port of the original
+> [Microcore Controller SDK](https://github.com/go-microcore/controller-sdk), written in Go.
+> For now the repository holds the project rules, the checks and a draft spec. There is no crate code: it appears once the spec is
 > approved. The API and the structure will change.
 
 The controller is the Microcore service that knows which services are running and which
@@ -46,4 +46,5 @@ tag `v1.0.0-rc.6`. If anything diverges — the original's code is authoritative
 
 This project is licensed under the terms of the [MIT License](LICENSE).
 
-Copyright © 2026 Microcore
+Copyright (c) 2025 Microcore (the original, in Go)\
+Copyright (c) 2026 rust-microcore (this port)

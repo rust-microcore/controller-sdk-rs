@@ -4,8 +4,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-> **В разработке, пользоваться пока нечем.** Это порт Microcore Controller SDK с Go на
-> Rust. Пока в репозитории правила проекта, проверки и черновик спеки. Кода крейтов
+> **В разработке, пользоваться пока нечем.** Это порт на Rust оригинального
+> [Microcore Controller SDK](https://github.com/go-microcore/controller-sdk), написанного на Go.
+> Пока в репозитории правила проекта, проверки и черновик спеки. Кода крейтов
 > нет: он появится после одобрения спеки. API и структура будут меняться.
 
 Контроллер — сервис Microcore, который знает, какие сервисы запущены и какие операции они
@@ -45,4 +46,5 @@ microcore-controller-sdk = { git = "https://github.com/rust-microcore/controller
 
 This project is licensed under the terms of the [MIT License](LICENSE).
 
-Copyright © 2026 Microcore
+Copyright (c) 2025 Microcore (оригинал на Go)\
+Copyright (c) 2026 rust-microcore (этот порт)
